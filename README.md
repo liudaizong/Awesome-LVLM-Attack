@@ -778,6 +778,10 @@ Here, we've summarized existing LVLM Attack methods in our survey paper👍.
   * Zhifang Zhang, Qi Wei, Weitong Chen, Olaf Maennel, Wei Emma Zhang, Zuomin Ren, Lei Feng, Miao Xu
   * The University of Queensland, Nanyang Technological University, Adelaide University, Tencent, Southeast University
   * [Arxiv2026] https://arxiv.org/abs/2610.16598
+* **Context-Shielded Backdoor Attack against Large Vision-Language Models** |  #
+  * Zhifang Zhang, Qiang Huang, Chenpeng Wang, Weitong Chen, Olaf Maennel, Wei Emma Zhang, Lei Feng, Lei Zhang, Miao Xu
+  * The University of Queensland, Fudan University, YiXin-AILab, Adelaide University, Southeast University
+  * [Arxiv2026] https://arxiv.org/abs/2611.01252
 
 ## Special-Attacks-For-LVLM-Applications
 * **Physical Backdoor Attack can Jeopardize Driving with Vision-Large-Language Models** | 
